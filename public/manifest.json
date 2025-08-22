@@ -1,0 +1,14 @@
+{
+  "name": "FinFox",
+  "description": "FinFox is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://ffe69973-5295-4f35-b153-146d6521519d.vistara.dev",
+  "properties": {
+    "app": {
+      "name": "FinFox",
+      "description": "FinFox is a Base Mini App built with Zara.",
+      "url": "https://ffe69973-5295-4f35-b153-146d6521519d.vistara.dev",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
